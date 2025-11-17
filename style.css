@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui;
+}
+
+body {
+  background: #111827;
+  color: #e5e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.game-wrapper {
+  background: #020617;
+  padding: 16px 20px;
+  border-radius: 16px;
+  border: 1px solid #1f2937;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+  width: 500px;
+  max-width: 98%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.stats {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  padding: 4px 8px;
+  border: 1px solid #374151;
+  border-radius: 999px;
+  background: #111827;
+  font-size: 13px;
+}
+
+#gameCanvas {
+  display: block;
+  margin-top: 8px;
+  border-radius: 10px;
+  background: #1f2937;
+  border: 1px solid #374151;
+  touch-action: none; /* 📱 Mobil boshqaruv uchun juda muhim */
+}
+
+.bottom-bar {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn {
+  padding: 6px 12px;
+  background: #111827;
+  color: white;
+  border: 1px solid #374151;
+  cursor: pointer;
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.btn:hover {
+  background: #1f2937;
+}
+
+.message {
+  font-size: 12px;
+  color: #fbbf24;
+}
+
+.hidden {
+  display: none;
+}
